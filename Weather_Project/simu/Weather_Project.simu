@@ -1,0 +1,70 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega32-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="mega32-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="Weather_Project.hex" Auto_Load="true" saveEepr="true" Logic_Symbol="false" Wdt_enabled="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,-80" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-1" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,40" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-2" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,-200" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-3" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Led" CircId="Led-1" mainComp="false" Show_id="false" Show_Val="false" Pos="240,-160" rotation="0" hflip="-1" vflip="1" label="Led-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-2" mainComp="false" Show_id="false" Show_Val="false" Pos="240,-80" rotation="0" hflip="-1" vflip="1" label="Led-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-3" mainComp="false" Show_id="false" Show_Val="false" Pos="240,-280" rotation="0" hflip="-1" vflip="1" label="Led-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="AudioOut" CircId="AudioOut-1" mainComp="false" Show_id="false" Show_Val="false" Pos="240,-240" rotation="0" hflip="1" vflip="1" label="AudioOut-1" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="Push" CircId="Push-1" mainComp="false" Show_id="false" Show_Val="false" Pos="240,0" rotation="0" hflip="1" vflip="1" label="Push-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" Key="1" />
+
+<item itemtype="Push" CircId="Push-2" mainComp="false" Show_id="false" Show_Val="false" Pos="240,60" rotation="0" hflip="1" vflip="1" label="Push-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" Key="2" />
+
+<item itemtype="Push" CircId="Push-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,40" rotation="0" hflip="1" vflip="1" label="Push-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" Key="3" />
+
+<item itemtype="Push" CircId="Push-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,-200" rotation="0" hflip="1" vflip="1" label="Push-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" Key="4" />
+
+<item itemtype="Buffer" CircId="Buffer-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-100,-200" rotation="0" hflip="1" vflip="1" label="Buffer-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Inverted="true" Tristate="false" Open_Collector="false" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-1" mainComp="false" Show_id="false" Show_Val="false" Pos="240,160" rotation="0" hflip="1" vflip="1" label="Seven Segment-1" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Oscope" CircId="Oscope-1" mainComp="false" Show_id="false" Show_Val="false" Pos="0,-350" rotation="0" hflip="1" vflip="1" label="Oscope-1" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="1018061742" TimPos="-280000000,-280000000,-280000000,-280000000," VolDiv="0.586685,0.586685,0.586685,0.586685," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="-0.629611,-0.629611,-0.629611,-0.629611," />
+
+<item itemtype="Ground" CircId="Ground-1" mainComp="false" Show_id="false" Show_Val="false" Pos="180,-160" rotation="0" hflip="1" vflip="1" label="Ground-1" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-2" mainComp="false" Show_id="false" Show_Val="false" Pos="300,-240" rotation="0" hflip="1" vflip="1" label="Ground-2" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="300,0" rotation="0" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-4" mainComp="false" Show_id="false" Show_Val="false" Pos="300,60" rotation="0" hflip="1" vflip="1" label="Ground-4" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-5" mainComp="false" Show_id="false" Show_Val="false" Pos="300,-80" rotation="0" hflip="1" vflip="1" label="Ground-5" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-6" mainComp="false" Show_id="false" Show_Val="false" Pos="300,220" rotation="0" hflip="1" vflip="1" label="Ground-6" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="300,-280" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-1" mainComp="false" Pos="100,-280" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Fixed Voltage-1-outnod" endpinid="mega32-1-RST" pointList="-284,-80,-80,-80,-80,0" />
+<item itemtype="Connector" uid="Connector-2" startpinid="mega32-1-PORTA0" endpinid="Led-1-lPin" pointList="80,-8,160,-8,160,-160,224,-160" />
+<item itemtype="Connector" uid="Connector-3" startpinid="Led-1-rPin" endpinid="Ground-1-Gnd" pointList="256,-160,180,-160" />
+<item itemtype="Connector" uid="Connector-4" startpinid="mega32-1-PORTA1" endpinid="AudioOut-1-lPin" pointList="80,-16,160,-16,160,-240,224,-240" />
+<item itemtype="Connector" uid="Connector-5" startpinid="AudioOut-1-rPin" endpinid="Ground-2-Gnd" pointList="256,-240,300,-240" />
+<item itemtype="Connector" uid="Connector-6" startpinid="mega32-1-PORTA2" endpinid="Push-1-pinP0" pointList="80,0,160,0,160,0,224,0" />
+<item itemtype="Connector" uid="Connector-7" startpinid="Push-1-switch0pinN" endpinid="Ground-3-Gnd" pointList="256,0,300,0" />
+<item itemtype="Connector" uid="Connector-8" startpinid="mega32-1-PORTA3" endpinid="Push-2-pinP0" pointList="80,8,160,8,160,60,224,60" />
+<item itemtype="Connector" uid="Connector-9" startpinid="Push-2-switch0pinN" endpinid="Ground-4-Gnd" pointList="256,60,300,60" />
+<item itemtype="Connector" uid="Connector-10" startpinid="mega32-1-PORTD5" endpinid="Led-2-lPin" pointList="80,32,160,32,160,-80,224,-80" />
+<item itemtype="Connector" uid="Connector-11" startpinid="Led-2-rPin" endpinid="Ground-5-Gnd" pointList="256,-80,300,-80" />
+<item itemtype="Connector" uid="Connector-12" startpinid="mega32-1-PORTB0" endpinid="Seven Segment-1-pin_a" pointList="80,40,180,40,180,132,224,132" />
+<item itemtype="Connector" uid="Connector-13" startpinid="mega32-1-PORTB1" endpinid="Seven Segment-1-pin_b" pointList="80,48,188,48,188,140,224,140" />
+<item itemtype="Connector" uid="Connector-14" startpinid="mega32-1-PORTB2" endpinid="Seven Segment-1-pin_c" pointList="80,56,196,56,196,148,224,148" />
+<item itemtype="Connector" uid="Connector-15" startpinid="mega32-1-PORTB3" endpinid="Seven Segment-1-pin_d" pointList="80,64,204,64,204,156,224,156" />
+<item itemtype="Connector" uid="Connector-16" startpinid="mega32-1-PORTB4" endpinid="Seven Segment-1-pin_e" pointList="80,72,212,72,212,164,224,164" />
+<item itemtype="Connector" uid="Connector-17" startpinid="mega32-1-PORTB5" endpinid="Seven Segment-1-pin_f" pointList="80,80,220,80,220,172,224,172" />
+<item itemtype="Connector" uid="Connector-18" startpinid="mega32-1-PORTB6" endpinid="Seven Segment-1-pin_g" pointList="80,88,228,88,228,180,224,180" />
+<item itemtype="Connector" uid="Connector-19" startpinid="Seven Segment-1-pin_commona" endpinid="Ground-6-Gnd" pointList="224,220,300,220" />
+<item itemtype="Connector" uid="Connector-20" startpinid="Fixed Voltage-2-outnod" endpinid="Push-3-pinP0" pointList="-284,40,-240,40" />
+<item itemtype="Connector" uid="Connector-21" startpinid="Push-3-switch0pinN" endpinid="mega32-1-PORTD0" pointList="-208,40,-160,40,-160,16,80,16" />
+<item itemtype="Connector" uid="Connector-22" startpinid="Fixed Voltage-3-outnod" endpinid="Push-4-pinP0" pointList="-284,-200,-240,-200" />
+<item itemtype="Connector" uid="Connector-23" startpinid="Push-4-switch0pinN" endpinid="Buffer-1-in0" pointList="-208,-200,-116,-200" />
+<item itemtype="Connector" uid="Connector-24" startpinid="Buffer-1-out" endpinid="Node-1-1" pointList="-84,-200,-20,-200,-20,-280,100,-280" />
+<item itemtype="Connector" uid="Connector-25" startpinid="Node-1-0" endpinid="mega32-1-PORTD2" pointList="100,-280,160,-280,160,0,80,0" />
+<item itemtype="Connector" uid="Connector-26" startpinid="Node-1-2" endpinid="Led-3-lPin" pointList="100,-280,224,-280" />
+<item itemtype="Connector" uid="Connector-27" startpinid="Led-3-rPin" endpinid="Ground-7-Gnd" pointList="256,-280,300,-280" />
+</circuit>

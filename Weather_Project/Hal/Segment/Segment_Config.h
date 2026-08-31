@@ -1,0 +1,4 @@
+#ifndef _HAL_SEGMENT_SEGMENT_CONFIG_H
+#define _HAL_SEGMENT_SEGMENT_CONFIG_H
+
+#endif

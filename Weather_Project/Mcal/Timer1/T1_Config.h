@@ -1,0 +1,12 @@
+#ifndef T1_CONFIG
+#define T1_CONFIG
+
+#define T1_INITIAL_TCNT1_VALUE      0x0000
+
+#define T1_INITIAL_OCR1A_VALUE      0x0000
+
+#define T1_INITIAL_OCR1B_VALUE      0x0000
+
+#define T1_INITIAL_ICR1_VALUE       0x0000
+
+#endif
